@@ -1,0 +1,23 @@
+# Machine learning and model utilities
+scikit-learn
+diffusers
+torch-ema
+# Graphics
+pygame
+
+# Core scientific packages
+numpy
+pandas
+torch
+matplotlib
+scipy
+
+# Data handling and visualization
+seaborn
+tqdm
+torchvision
+pytorch-lightning
+wandb
+zarr
+pyarrow
+Pillow
